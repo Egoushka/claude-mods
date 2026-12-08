@@ -7,6 +7,8 @@
 
 # claude-mods
 
+Docs: <https://hrabovskyi.online/projects/claude-mods/docs/>
+
 > Sixteen Claude Code mods you install one at a time: guardrails, a model router, a slop filter, memory recall, a live pane and more.
 
 <!-- readme:status:start -->
