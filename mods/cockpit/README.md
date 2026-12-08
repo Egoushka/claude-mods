@@ -2,6 +2,10 @@
 
 A live pane for what surrounds the session. `/cockpit` opens it.
 
+```
+/plugin install cockpit --marketplace Egoushka/claude-mods
+```
+
 | Section | What it shows | Source |
 |---|---|---|
 | cost, context | session cost, context fill | `session.measure` and `$.session.usage()`, pushed by the engine |

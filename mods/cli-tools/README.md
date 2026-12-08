@@ -2,6 +2,10 @@
 
 Turns shell commands into typed tools. Each one is registered with its schema in the prompt from the first turn (not behind ToolSearch), so the model calls it directly as `mcp__cli-tools__<name>`.
 
+```
+/plugin install cli-tools --marketplace Egoushka/claude-mods
+```
+
 ## Setting
 
 `tools` is a JSON array of:

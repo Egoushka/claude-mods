@@ -2,6 +2,10 @@
 
 Rules you'd otherwise write in CLAUDE.md and hope the model follows, enforced by the engine.
 
+```
+/plugin install guardrails --marketplace Egoushka/claude-mods
+```
+
 | Feature | What it does | Hooks |
 |---|---|---|
 | Boundary | A session whose folder matches `boundaryPaths` cannot call `fencedTools` or reach `fencedHosts` (WebFetch URLs, shell commands). Sessions outside it cannot call `insideOnlyTools`. Use it to keep employer code away from personal services, or the reverse. The folder is judged on every call, not only at session start: a session that began elsewhere is fenced from the first built-in tool call that names a path under `boundaryPaths` (Read, Edit, Bash, …). Relative paths count: they are resolved against the session folder, and in a shell command against each `cd`, `pushd` or `-C` before them. A fence with no known folder fails closed. Fenced tools are also dropped from the model's tool list (inside), and `insideOnlyTools` outside, so the model is not offered what it would be refused. | `session.start`, `tool.call`, `tool.list` |

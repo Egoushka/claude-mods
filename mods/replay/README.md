@@ -2,6 +2,10 @@
 
 Scrub through what a session changed, one turn at a time.
 
+```
+/plugin install replay --marketplace Egoushka/claude-mods
+```
+
 `/replay` opens a pane. Its header reads `◀ turn 4 (3 of 7) ▶`: the arrows (keys `p` and `n` when the pane has focus) move between turns that changed a file, and the numbered strip under it jumps to a turn. Below, each change of that turn is a file name with `+added −removed`, and its unified diff drawn by the `Code` element in `diff` format.
 
 ## What is recorded

@@ -2,6 +2,10 @@
 
 A quiet second reviewer. After a turn that changed files, a read-only subagent reads the diff and looks for correctness bugs. A row above the prompt says `rival: 2 findings` with **Show** (a pane listing each as `file:line`, a concrete failure scenario and a confidence), **Fix these** (submits a prompt that quotes the findings and asks Claude to verify each and fix only the real ones) and **Dismiss**.
 
+```
+/plugin install rival --marketplace Egoushka/claude-mods
+```
+
 | Part | What it does | Hooks |
 |---|---|---|
 | Reviewer agent | `rival:reviewer`, registered at session start. Tools: Read, Grep, Glob, Bash. Its prompt asks for correctness bugs only, each with file:line, a failing scenario and a confidence, as JSON. No style, naming or test remarks. | `$.agent.register` |

@@ -2,6 +2,10 @@
 
 Active hours per repo, and a drafted post when you merge a pull request in a public repo.
 
+```
+/plugin install ledger --marketplace Egoushka/claude-mods
+```
+
 ## Hours
 
 Time counts as active in two ways: the length of each turn, and the gap between the end of one turn and your next prompt when that gap is shorter than `idleMinutes`. A longer gap is a break and counts for nothing. Time is keyed by the repo root (`git rev-parse --show-toplevel`, the session folder outside a repo) and the local day, and kept in the plugin's store, so it survives sessions.
