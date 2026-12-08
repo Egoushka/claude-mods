@@ -82,6 +82,9 @@ claude plugin install guardrails --marketplace Egoushka/claude-mods
 In the desktop app: click + next to the prompt box, then Plugins, Add marketplace with `Egoushka/claude-mods`, then
 Add plugin. Swap `guardrails` for any mod above; settings show up in the config menu.
 
+First run: `claude plugin list` shows the mod and its version. A mod has nothing to diagnose on its own, so a bug report
+needs that version, your OS and `claude --version`.
+
 ## How it works
 
 Each mod is a folder under `mods/` listed in [.claude-plugin/marketplace.json](.claude-plugin/marketplace.json). Its

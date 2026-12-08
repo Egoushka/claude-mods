@@ -3,7 +3,7 @@
 Spend less on tokens and money. Four small features, each on its own switch.
 
 ```
-/plugin install thrift --marketplace <owner>/<repo>
+/plugin install thrift --marketplace Egoushka/claude-mods
 ```
 
 The band above the prompt (shared with other mods; thrift draws on top of whatever is already there) shows up to three lines:

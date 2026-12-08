@@ -2,6 +2,10 @@
 
 Keeps Claude's replies plain and backed by evidence. Two parts, each with its own switch.
 
+```
+/plugin install voice --marketplace Egoushka/claude-mods
+```
+
 ## Slop filter
 
 Hooks `session.append` on the model's response rows and rewrites their text blocks before they are stored. The model and the transcript file read the clean text; thinking and tool-use blocks are never touched.

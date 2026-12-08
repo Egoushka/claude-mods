@@ -3,7 +3,7 @@
 Gives Claude the context you would otherwise retype. Five parts, each on its own switch.
 
 ```
-/plugin install recall --marketplace <owner>/<repo>
+/plugin install recall --marketplace Egoushka/claude-mods
 ```
 
 ## What it does

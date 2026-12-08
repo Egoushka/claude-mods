@@ -2,6 +2,10 @@
 
 Claude extends itself, with your approval. It registers a tool `forge` (always in the tool list) that the model calls with `{ name, purpose, files }` to propose a new mod. Nothing is written until you press Approve.
 
+```
+/plugin install forge --marketplace Egoushka/claude-mods
+```
+
 **Mods are not sandboxed.** A mod's hooks run inside Claude Code with the same reach as the CLI: files, processes, the network, your tool calls. Approval is the only safety boundary, and the dialog is where it holds: read every file before you press Approve. Forge never installs or enables what it writes.
 
 ## What happens
