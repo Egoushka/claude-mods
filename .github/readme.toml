@@ -17,9 +17,9 @@ specimen = [
 ]
 
 [demo]
-title = "install guardrails, then run its tests: one real run from docs/demo.md"
+title = "claude plugin test mods/guardrails: one real run from docs/demo.md"
 transcript = "docs/demo.md"
-show = "13-51"
+show = "27-51"
 cols = 78
 
 [quickstart]

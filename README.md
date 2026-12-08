@@ -22,10 +22,10 @@ own model requests.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/readme/demo-dark.svg">
-  <img alt="Terminal recording: install guardrails, then run its tests: one real run from docs/demo.md" src=".github/readme/demo-light.svg">
+  <img alt="Terminal recording: claude plugin test mods/guardrails: one real run from docs/demo.md" src=".github/readme/demo-light.svg">
 </picture>
 
-<sub>One real run, quoted from <a href="docs/demo.md">docs/demo.md</a>: guardrails installed into a fresh Claude Code 2.1.303 with no account signed in, then its 18 tests pass.</sub>
+<sub>One real run, quoted from <a href="docs/demo.md">docs/demo.md</a>: guardrails installed into a fresh Claude Code 2.1.303 with no account signed in, the card is the test step: 18 tests pass.</sub>
 
 ## Quickstart
 
