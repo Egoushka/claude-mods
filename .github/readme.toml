@@ -1,0 +1,26 @@
+# README system (Egoushka/ci readme-kit): the banner, the promise line and the demo are drawn from this file.
+name = "claude-mods"
+promise = "Fifteen Claude Code mods you install one at a time: guardrails, a model router, a slop filter, memory recall, a live pane and more."
+kind = "tool"
+tags = ["TypeScript", "Claude Code plugins", "15 mods"]
+# Lines of the same real run (docs/demo.md), cut to the outcome; the demo card below quotes more of it.
+specimen = [
+  "$ claude plugin install guardrails@claude-mods",
+  "✔ Successfully installed plugin: guardrails",
+  "",
+  "$ claude plugin test mods/guardrails",
+  "(pass) rules > flags irreversible commands",
+  "(pass) hooks > the loop breaker stops the",
+  "       fourth identical failure",
+  " 18 pass",
+  " 0 fail",
+]
+
+[demo]
+title = "claude plugin test mods/guardrails: one real run from docs/demo.md"
+transcript = "docs/demo.md"
+show = "27-51"
+cols = 78
+
+[quickstart]
+image = "node:22"
